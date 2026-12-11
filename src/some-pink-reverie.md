@@ -64,6 +64,6 @@ You’re welcome to translate these, though literature often loses its nuance in
 
 2026年2月，银河猫猫侠完稿。致爱莉希雅与昔涟。
 
-![Cyrene and Demiurge](cyrene.jpg)
+![Cyrene and Demiurge](assets/cyrene.jpg)
 
 _游戏截图：往昔的涟漪与德谬歌_
